@@ -1,0 +1,6 @@
+{
+  "name": "Peyek Lina",
+  "description": "High-converting Neo-Brutalist landing page and robust Admin Dashboard for Peyek Lina, featuring an integrated order flow, shipping calculator, mock payment gateway, and financial analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
